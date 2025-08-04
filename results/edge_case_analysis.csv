@@ -1,0 +1,13 @@
+Problem_ID,Agent_Name,Edge_Case_Category,Edge_Case_Description,Expected_Behavior,Test_Generated,Test_Function_Name,Test_Quality,Detection_Method
+LC373_two_sum,cursor,Empty Input,Empty array or null input,Should handle gracefully,Yes,test_empty_input,High,Pattern Matching
+LC373_two_sum,cursor,Boundary Values,Minimum/maximum values,Should work correctly,Yes,test_boundary_values,High,Pattern Matching
+LC373_two_sum,cursor,Invalid Input,Invalid or malformed input,Should raise appropriate error,No,test_invalid_input,Low,Pattern Matching
+LC373_two_sum,copilot,Empty Input,Empty array or null input,Should handle gracefully,Yes,test_empty_input,High,Pattern Matching
+LC373_two_sum,copilot,Boundary Values,Minimum/maximum values,Should work correctly,Yes,test_boundary_values,High,Pattern Matching
+LC373_two_sum,copilot,Invalid Input,Invalid or malformed input,Should raise appropriate error,No,test_invalid_input,Low,Pattern Matching
+LC373_two_sum,claude_code,Empty Input,Empty array or null input,Should handle gracefully,Yes,test_empty_input,High,Pattern Matching
+LC373_two_sum,claude_code,Boundary Values,Minimum/maximum values,Should work correctly,Yes,test_boundary_values,High,Pattern Matching
+LC373_two_sum,claude_code,Invalid Input,Invalid or malformed input,Should raise appropriate error,No,test_invalid_input,Low,Pattern Matching
+LC373_two_sum,codewhisperer,Empty Input,Empty array or null input,Should handle gracefully,Yes,test_empty_input,High,Pattern Matching
+LC373_two_sum,codewhisperer,Boundary Values,Minimum/maximum values,Should work correctly,Yes,test_boundary_values,High,Pattern Matching
+LC373_two_sum,codewhisperer,Invalid Input,Invalid or malformed input,Should raise appropriate error,No,test_invalid_input,Low,Pattern Matching

@@ -1,0 +1,54 @@
+# ruff.toml - Code quality analysis configuration
+[tool.ruff]
+# Target Python version for compatibility checking
+target-version = "py39"
+
+# File patterns to analyze
+include = ["generated_tests/**/*.py", "leetcode_problems/**/*.py"]
+exclude = [
+    "__pycache__",
+    ".pytest_cache", 
+    "results/",
+    ".venv/",
+]
+
+# Line length standard for readability analysis
+line-length = 88
+
+[tool.ruff.lint]
+# Comprehensive rule set for thorough quality analysis
+select = [
+    "E",    # pycodestyle errors - basic syntax and style issues
+    "W",    # pycodestyle warnings - potential style problems
+    "F",    # Pyflakes - logical errors and unused variables
+    "C90",  # mccabe complexity - function complexity measurement
+    "I",    # isort - import organization and style
+    "N",    # pep8-naming - naming convention compliance
+    "D",    # pydocstyle - documentation quality assessment
+    "UP",   # pyupgrade - modern Python idiom usage
+    "S",    # bandit - security vulnerability detection
+    "B",    # flake8-bugbear - likely bug detection
+    "A",    # flake8-builtins - builtin shadowing detection
+    "C4",   # flake8-comprehensions - list/dict comprehension quality
+    "T20",  # flake8-print - print statement detection
+    "PT",   # flake8-pytest-style - pytest best practices
+]
+
+# Rules to ignore for generated test code analysis
+ignore = [
+    "D100",  # Missing docstring in public module - not critical for tests
+    "D103",  # Missing docstring in public function - tests are often self-documenting
+    "T201",  # print statements - sometimes needed for debugging generated tests
+]
+
+# Complexity thresholds for maintainability measurement
+[tool.ruff.lint.mccabe]
+max-complexity = 10  # Functions above this are flagged as too complex
+
+# Import sorting configuration for consistency
+[tool.ruff.lint.isort]
+force-single-line = true  # One import per line for clearer diffs
+
+# Documentation style requirements
+[tool.ruff.lint.pydocstyle]
+convention = "google"  # Use Google docstring style for consistency

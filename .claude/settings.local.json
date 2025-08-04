@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(rm:*)",
+      "Bash(find:*)",
+      "Bash(for file in *.py)",
+      "Bash(do if [ \"$file\" != \"__init__.py\" ])",
+      "Bash(then echo \"Checking $file:\")",
+      "Bash(python3:*)",
+      "Bash(echo:*)",
+      "Bash(fi)",
+      "Bash(done)"
+    ],
+    "deny": []
+  }
+}
