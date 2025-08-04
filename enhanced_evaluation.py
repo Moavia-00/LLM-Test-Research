@@ -379,8 +379,17 @@ class ResearchEvaluationPipeline:
             syntax_errors = self._count_syntax_errors(result.stderr)
             runtime_errors = self._count_runtime_errors(result.stdout, result.stderr)
             
-            print(f"    Test execution: {'✅ Success' if result.returncode == 0 else '⚠️ Issues'}")
+            success = result.returncode == 0
+            print(f"    Test execution: {'✅ Success' if success else '⚠️ Issues'}")
             print(f"    Coverage: {coverage_data.get('line_coverage_percent', 0):.1f}% line, {coverage_data.get('branch_coverage_percent', 0):.1f}% branch")
+            
+            # Show detailed error output when tests fail
+            if not success:
+                print(f"    📋 Detailed Test Output:")
+                if result.stdout:
+                    print(f"    STDOUT:\n{result.stdout}")
+                if result.stderr:
+                    print(f"    STDERR:\n{result.stderr}")
             
             return {
                 'execution_success': result.returncode == 0,
@@ -1193,6 +1202,11 @@ Examples:
                     print(f"✅ Success: {result.line_coverage_percent:.1f}% coverage")
                 else:
                     print(f"⚠️  Issues detected")
+                    print(f"    Tests: {result.tests_failed} failed out of {result.tests_total} total")
+                    if result.syntax_errors > 0:
+                        print(f"    Syntax errors: {result.syntax_errors}")
+                    if result.runtime_errors > 0:
+                        print(f"    Runtime errors: {result.runtime_errors}")
                 
                 # Save results if requested
                 if args.save:

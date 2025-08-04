@@ -1,6 +1,7 @@
-# Problem: Combination Sum
-# Difficulty: Medium
-
+"""
+Problem: Combination Sum
+Difficulty: Medium
+"""
 class Solution(object):
     def combinationSum(self, candidates, target):
         """
