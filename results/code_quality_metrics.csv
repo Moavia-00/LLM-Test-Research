@@ -1,5 +1,0 @@
-Problem_ID,Agent_Name,Function_Name,Lines_Of_Code,Cyclomatic_Complexity,Nesting_Depth,Variable_Names_Quality,Function_Names_Quality,Documentation_Present,Documentation_Quality,Code_Duplication,Import_Organization,Overall_Readability
-LC373_two_sum,cursor,test_two_sum.py,149,0.0,2,Good,Good,Yes,3.0,Low,Good,100
-LC373_two_sum,copilot,test_two_sum.py,149,0.0,2,Good,Good,Yes,3.0,Low,Good,100
-LC373_two_sum,claude_code,test_two_sum.py,149,0.0,2,Good,Good,Yes,3.0,Low,Good,100
-LC373_two_sum,codewhisperer,test_two_sum.py,149,0.0,2,Good,Good,Yes,3.0,Low,Good,100

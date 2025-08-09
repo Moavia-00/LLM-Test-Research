@@ -18,12 +18,23 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        steps, lastRearch, maxReach = 0, 0 ,0
+        if len(nums) <= 1:
+            return 0
+            
+        # If we can't move from start, return 0
+        if nums[0] <= 0:
+            return 0
+            
+        steps, currentEnd, farthest = 0, 0, 0
 
-        for index in range(len(nums)):
-            if index > lastRearch:
-                lastRearch = maxReach
+        for i in range(len(nums) - 1):
+            farthest = max(farthest, i + nums[i])
+            
+            if i == currentEnd:
                 steps += 1
-            maxReach = max(maxReach, index + nums[index])
+                currentEnd = farthest
+                
+                if currentEnd >= len(nums) - 1:
+                    break
 
-        return steps if maxReach == len(nums) - 1 else 0
+        return steps if farthest >= len(nums) - 1 else 0

@@ -12,7 +12,9 @@
       "Bash(python3:*)",
       "Bash(echo:*)",
       "Bash(fi)",
-      "Bash(done)"
+      "Bash(done)",
+      "mcp__ide__getDiagnostics",
+      "Bash(python -m pytest generated_tests/claude_code/test_edit_distance.py -v)"
     ],
     "deny": []
   }

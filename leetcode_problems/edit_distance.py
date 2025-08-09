@@ -1,6 +1,6 @@
-# Difficulty: Hard
 """
 LeetCode Problem 72: Edit Distance
+Difficulty: Hard
 
 Given two strings word1 and word2, return the minimum number of operations required to convert word1 to word2.
 

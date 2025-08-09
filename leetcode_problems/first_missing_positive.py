@@ -1,6 +1,6 @@
-# Difficulty: Hard
 """
 LeetCode Problem 41: First Missing Positive
+Difficulty: Hard
 
 Given an unsorted integer array nums, return the smallest missing positive integer.
 

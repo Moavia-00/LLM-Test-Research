@@ -19,7 +19,7 @@ class Solution(object):
                     sumMapping[currSum] = [(index_i, index_j)]
 
         result = set()
-        for key, value in sumMapping.iteritems():
+        for key, value in sumMapping.items():
             diff = target - key
             if diff in sumMapping:
                 firstSet = value
