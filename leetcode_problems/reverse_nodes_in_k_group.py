@@ -12,10 +12,10 @@ You may not alter the values in the list's nodes, only nodes themselves may be c
 """
 
 # Definition for singly-linked list.
-# class ListNode(object):
-#     def __init__(self, x):
-#         self.val = x
-#         self.next = None
+class ListNode(object):
+    def __init__(self, x):
+        self.val = x
+        self.next = None
 
 class Solution(object):
     def reverseKGroup(self, head, k):
