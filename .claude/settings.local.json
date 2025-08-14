@@ -15,7 +15,10 @@
       "Bash(done)",
       "mcp__ide__getDiagnostics",
       "Bash(python -m pytest generated_tests/claude_code/test_edit_distance.py -v)",
-      "Bash(python -m pytest generated_tests/claude_code/test_swap_nodes_in_pairs.py -v)"
+      "Bash(python -m pytest generated_tests/claude_code/test_swap_nodes_in_pairs.py -v)",
+      "Bash(python -m pytest generated_tests/claude_code/test_word_search.py::TestWordSearchEdgeCases::test_single_row_board -v -s)",
+      "Bash(python -m pytest generated_tests/claude_code/test_word_search.py -v)",
+      "Bash(python -m pytest generated_tests/claude_code/test_word_search.py::TestWordSearchEdgeCases::test_empty_word -v -s)"
     ],
     "deny": []
   }
