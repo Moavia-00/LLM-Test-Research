@@ -115,7 +115,7 @@ class TestAddBinary:
         # Create strings that would stress the algorithm
         a = "1" + "0" * 999  # 1000 characters
         b = "1"
-        expected = "1" + "0" * 999
+        expected = "1" + "0" * 998 + "1"  # Adding 1 to the rightmost position
         assert self.solution.addBinary(a, b) == expected
 
     def test_add_binary_worst_case_carry_propagation(self):
