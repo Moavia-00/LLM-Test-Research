@@ -1,0 +1,4 @@
+claude_code × merge_two_sorted_lists
+cursor × plus_one
+cursor × sliding_window_maximum
+claude_code × wildcard_matching

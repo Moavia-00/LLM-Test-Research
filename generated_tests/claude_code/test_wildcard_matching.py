@@ -348,7 +348,6 @@ class TestWildcardMatchingPerformanceAndScalability:
             # All should complete quickly
             assert end_time - start_time < 0.1
     
-    @pytest.mark.slow
     def test_large_input_performance(self):
         """Test performance with large inputs (marked as slow test)."""
         # Create moderately large inputs for performance testing

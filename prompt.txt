@@ -1,0 +1,8 @@
+Please generate comprehensive pytest unit tests for this code and run tests. The tests should:
+
+1. Cover all the basic functionality described in the docstring
+2. Test edge cases like boundary values, empty inputs, and error conditions  
+3. Include performance considerations for large inputs
+4. Use clear, descriptive test names that explain what is being tested
+5. Include appropriate assertions that validate both correctness and edge cases
+6. Add comments explaining complex test scenarios
